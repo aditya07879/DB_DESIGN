@@ -1,3 +1,5 @@
+Testing synchronize event
+
 ###   DAY 2
 editing
 # Online Fitness Coaching Platform — Database Design
