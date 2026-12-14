@@ -1,4 +1,4 @@
-###DAY 2
+###   DAY 2
 editing
 # Online Fitness Coaching Platform — Database Design
 
