@@ -1,5 +1,5 @@
-Testing synchronize event
-
+this is aditya wether app botttttttt
+ fix it if u can 
 ###   DAY 2
 editing
 # Online Fitness Coaching Platform — Database Design
