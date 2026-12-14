@@ -1,5 +1,5 @@
 ###DAY 2
-
+editing
 # Online Fitness Coaching Platform — Database Design
 
 Database design for an online fitness coaching platform where trainers manage clients, sell coaching plans, schedule sessions, track progress, and handle subscriptions.
